@@ -1,0 +1,155 @@
+body {
+    font-family: 'Microsoft JhengHei', sans-serif;
+    background-color: #212529;
+    color: #f8f9fa;
+    padding-bottom: 280px;
+}
+
+.container {
+    padding-top: 2rem;
+}
+
+h4, h5 {
+    color: #ced4da;
+}
+
+#text-to-type {
+    font-size: 1.8rem; /* Larger font for Chinese characters */
+    letter-spacing: 5px; /* More spacing for characters */
+    user-select: none;
+    background-color: #343a40;
+    color: #f8f9fa;
+    border: 1px solid #495057;
+    line-height: 2.8rem;
+}
+
+#text-to-type span {
+    padding: 2px 1px;
+    border-radius: 3px;
+}
+
+#text-input {
+    background-color: #495057;
+    color: #f8f9fa;
+    border: 1px solid #6c757d;
+}
+
+#text-input:focus {
+    background-color: #495057;
+    color: #f8f9fa;
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0,123,255,.25);
+}
+
+/* Styles for the character spans in the typing area */
+#text-to-type .current {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+#text-to-type .correct {
+    color: #28a745;
+    background-color: transparent;
+}
+
+#text-to-type .incorrect {
+    color: #dc3545;
+    background-color: #dc354522; /* Light red background */
+    text-decoration: line-through;
+}
+
+/* Styles for the hint area */
+#key-hint {
+    font-size: 1.2rem;
+    font-weight: normal;
+    color: #f8f9fa;
+    background-color: transparent !important;
+}
+
+.hint-key {
+    display: inline-block;
+    padding: 0.2em 0.4em;
+    margin: 0 0.2em;
+    background-color: #495057;
+    border: 1px solid #6c757d;
+    border-radius: 4px;
+}
+
+/* Styles for the virtual keyboard */
+.keyboard-wrapper {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+    background-color: #212529;
+    z-index: 100;
+}
+
+#virtual-keyboard {
+    padding: 10px;
+    background-color: #343a40;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+
+.keyboard-row {
+    display: flex;
+    margin-bottom: 5px;
+}
+
+.keyboard-row.row-1 { margin-left: 40px; }
+.keyboard-row.row-2 { margin-left: 55px; }
+.keyboard-row.row-3 { margin-left: 80px; }
+
+.key {
+    display: inline-block;
+    min-width: 45px;
+    height: 45px;
+    line-height: 45px;
+    text-align: center;
+    border: 1px solid #6c757d;
+    border-radius: 5px;
+    margin: 3px;
+    cursor: pointer;
+    user-select: none;
+    background-color: #495057;
+    color: #f8f9fa;
+    font-size: 1.2rem;
+    transition: all 0.1s ease-in-out;
+    position: relative;
+}
+
+.key:hover {
+    background-color: #6c757d;
+    border-color: #adb5bd;
+}
+
+.key:active, .key.active {
+    background-color: #adb5bd;
+    color: #212529;
+    transform: scale(0.95);
+    border-color: #f8f9fa;
+}
+
+.en-char {
+    position: absolute;
+    bottom: 2px;
+    right: 4px;
+    font-size: 0.8rem;
+    color: #ced4da;
+}
+
+.spacer {
+    background-color: transparent;
+    border: none;
+    cursor: default;
+    box-shadow: none;
+}
+
+.spacer:hover {
+    background-color: transparent;
+    border: none;
+}
